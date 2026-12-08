@@ -82,9 +82,10 @@ systemd-nspawn --keep-unit \
 
 nspawn 不引入抽象层。
 
-- 无性能开销。比如 PVE 的 LXC 默认只能使用 qcow 虚拟磁盘，改成 rootfs 需要手动改配置文件。
-- 不需要任何转换工具就可以迁移、备份、救援；可以只对特定文件备份，缩减备份体积和耗时、提高备份原子性。
-- 可以直接使用自家 systemd 套件的功能：用 systemd unit 实现后台启动、服务依赖、日志查询；用 systemd-network 配置容器内网络，不需要 iproute2 那样写命令，也不需要逆天 nmcli 的 daemon 常驻。
+- 无性能开销。比如 PVE 的 LXC 默认只能使用 qcow 虚拟磁盘，改成 rootfs 需要手动改配置文
+- 不需要任何转换工具就可以迁移、备份、救援；可以只对特定文件备份，缩减备份体积和耗时、提高备份原子
+- 可以直接使用自家 systemd 套件的功能：用 systemd unit 实现后台启动、服务依赖、日志查询
+- 用 systemd-network 配置容器内网络，不需要 iproute2 那样写命令，也不需要逆天 nmcli 的 daemon 常驻
 
 故不存在 5/6 问题。
 
